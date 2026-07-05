@@ -11,14 +11,14 @@ The application also records observability metrics for every request, making it 
 
 Features
 
-AI-powered supplier risk chatbot
-Retrieval-Augmented Generation (RAG)
-NVIDIA Llama 3.1 Instruct model
-NVIDIA Embedding model
-FAISS vector database
-Automatic document ingestion
-Semantic search
-Source-aware responses
-Response time logging
-Observability dashboard (CSV)
+AI-powered supplier risk chatbot,
+Retrieval-Augmented Generation (RAG),
+NVIDIA Llama 3.1 Instruct model,
+NVIDIA Embedding model,
+FAISS vector database,
+Automatic document ingestion,
+Semantic search,
+Source-aware responses,
+Response time logging,
+Observability dashboard (CSV),
 Streamlit web interface
