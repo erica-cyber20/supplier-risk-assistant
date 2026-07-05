@@ -1,0 +1,31 @@
+Supplier Performance Report
+
+Supplier: Acme Components LLC
+
+Q1 2026 Metrics
+
+On-Time Delivery:
+January: 97%
+February: 94%
+March: 91%
+
+Average Delivery Time:
+January: 5 days
+February: 7 days
+March: 10 days
+
+Product Defect Rate:
+January: 0.8%
+February: 1.2%
+March: 1.5%
+
+Issues Identified:
+- Labor shortages.
+- Transportation disruptions.
+- Reduced manufacturing capacity.
+
+Customer Impact:
+Three production lines experienced delays due to late component delivery.
+
+Trend:
+Performance metrics have deteriorated over the last three months.

@@ -1,0 +1,36 @@
+Financial Assessment Report
+
+Supplier: Acme Components LLC
+
+Annual Revenue:
+2024: $550 million
+2025: $510 million
+
+Operating Margin:
+2024: 12%
+2025: 7%
+
+Debt-to-Equity Ratio:
+2024: 1.5
+2025: 2.8
+
+Cash Reserves:
+2024: $80 million
+2025: $42 million
+
+Credit Rating:
+BBB-
+
+Concerns:
+- Revenue declined by 7%.
+- Operating margins compressed significantly.
+- Debt burden increased.
+- Cash reserves reduced by nearly 50%.
+
+Strengths:
+- Positive cash flow remains.
+- No bankruptcy filings identified.
+- Long-term customer contracts remain in place.
+
+Overall Financial Risk Rating:
+Moderate

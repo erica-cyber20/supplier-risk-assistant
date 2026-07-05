@@ -1,0 +1,5 @@
+timestamp,user_question,response_time_seconds,retrieved_chunks,model_used,status,failure_reason
+2026-06-20T17:28:50.041890,what are the top supplier risks?,4.01,4,meta/llama-3.1-8b-instruct,success,
+2026-06-20T18:52:03.699028,What are the risks for Acme?,6.47,4,meta/llama-3.1-8b-instruct,success,
+2026-06-20T18:52:53.467412,What is the salary of the Acme CEO?,4.64,4,meta/llama-3.1-8b-instruct,success,
+2026-06-20T18:55:10.915668,What are the top supplier risks?,4.66,4,meta/llama-3.1-8b-instruct,success,

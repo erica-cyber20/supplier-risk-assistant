@@ -1,0 +1,32 @@
+Supplier Contract Agreement
+
+Supplier Name: Acme Components LLC
+Customer: Global Manufacturing Inc.
+Effective Date: January 1, 2026
+Contract Expiration: December 31, 2027
+
+Scope of Services:
+Acme Components LLC will supply electronic components for manufacturing operations.
+
+Performance Requirements:
+- Maintain 98% on-time delivery.
+- Defect rate shall not exceed 1%.
+- Notify customer of supply disruptions within 24 hours.
+
+Cybersecurity Requirements:
+- Supplier shall maintain SOC 2 Type II certification.
+- Multi-factor authentication must be enforced for all administrative access.
+- Security incidents must be reported within 48 hours.
+
+Financial Terms:
+- Net 60 payment terms.
+- Annual contract value: $4,500,000.
+
+Termination Clause:
+Customer may terminate the agreement immediately for:
+- Repeated delivery failures.
+- Material breach of cybersecurity requirements.
+- Bankruptcy or insolvency.
+
+Business Continuity:
+Supplier shall maintain disaster recovery capabilities and redundant manufacturing facilities.

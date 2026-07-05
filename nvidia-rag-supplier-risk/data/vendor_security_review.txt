@@ -1,0 +1,33 @@
+Vendor Security Assessment
+
+Supplier: Acme Components LLC
+Assessment Date: February 10, 2026
+
+Overall Risk Rating: Moderate
+
+Positive Findings:
+- Multi-factor authentication implemented.
+- Endpoint detection and response deployed.
+- Annual penetration testing performed.
+
+Findings:
+1. Third-party vulnerability management process is immature.
+
+2. Critical patching timelines average 45 days, exceeding company policy.
+
+3. Two high-severity vulnerabilities remained open for over 90 days.
+
+4. Employee phishing test failure rate is 18%.
+
+5. Security awareness training occurs annually.
+
+Compliance:
+SOC 2 Type II certified.
+
+Recommendations:
+- Reduce patch cycle to under 14 days.
+- Increase phishing awareness training.
+- Implement continuous vulnerability monitoring.
+
+Risk Level:
+Medium to High
